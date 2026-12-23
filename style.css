@@ -208,3 +208,21 @@ stroke-linejoin:round;
 vertical-align:-2px;
 margin-right:5px;
 }
+
+.textbox i,
+.textbox em{
+    background:linear-gradient(
+        90deg,
+        #D5F0FF,
+        #91C9E8,
+        #B8DDF5,
+        #D5F0FF
+    );
+    -webkit-background-clip:text;
+    background-clip:text;
+    -webkit-text-fill-color:transparent;
+    color:transparent;
+    text-shadow:
+        0 0 4px rgba(145,201,232,.35),
+        0 0 9px rgba(145,201,232,.2);
+}
