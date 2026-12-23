@@ -149,7 +149,7 @@ padding:5px 9px;
 border:1px solid rgba(190,205,255,.35);
 background:rgba(30,30,30,.9);
 color:#BFBFBF;
-font-size:10px;
+font-size:12px;
 border-radius:999px;
 font-family:"Cormorant Garamond",serif;
 cursor:pointer;
@@ -212,7 +212,7 @@ background:linear-gradient(
 90deg,
 #D5F0FF,
 #91C9E8,
-#B8DDF5,
+#5EA4CC,
 #D5F0FF
 );
 -webkit-background-clip:text;
