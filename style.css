@@ -23,7 +23,7 @@ display:block;
 position:relative;
 background-image:url("https://i.imgur.com/ab2YZqP.png");
 background-position:center;
-clip-path:path("M 0 90 L 0 64 C 0 53 7 47 20 41 C 44 31 60 24 75 10 C 84 3 94 5 110 5 L 440 5 C 456 5 466 3 475 10 C 490 24 506 31 530 41 C 543 47 550 53 550 64 L 550 90 Z");
+clip-path:path("M 0 90 L 0 64 C 0 53 6.36 47 18.18 41 C 40 31 54.55 24 68.18 10 C 76.36 3 85.45 5 100 5 L 400 5 C 414.55 5 423.64 3 431.82 10 C 445.45 24 460 31 481.82 41 C 493.64 47 500 53 500 64 L 500 90 Z");
 }
 
 .midfrost-bottom-side{
@@ -110,7 +110,7 @@ height:100px;
 margin:0;
 position:relative;
 flex:0 0 130px;
-transform:translateX(40px);
+transform:translateX(15px);
 }
 
 .midfrost-frame-svg{
@@ -141,7 +141,7 @@ justify-content:center;
 gap:10px;
 margin:0;
 min-width:0;
-transform:translateX(-60px);
+transform:translateX(-35px);
 }
 
 .midfrost-chip{
@@ -178,7 +178,7 @@ z-index:5;
 width:340px;
 position:absolute;
 top:90px;
-left:55px;
+left:30px;
 }
 
 #midfrost-box:hover .midfrost-hanging-snowflake{
