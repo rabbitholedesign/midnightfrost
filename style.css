@@ -2,7 +2,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Crafty+Girls&family=Cormorant+Garamond&family=Fleur+De+Leah&family=Imperial+Script&family=Overlock+SC&family=Passions+Conflict&display=swap');
 
 #midfrost-box{
-width:550px;
+width:500px;
 display:flex;
 flex-direction:column;
 position:relative;
@@ -16,7 +16,7 @@ background-image:url("https://i.imgur.com/lsuR7z0.png");
 }
 
 .midfrost-top-side{
-width:550px;
+width:500px;
 height:90px;
 flex:0 0 90px;
 display:block;
@@ -27,7 +27,7 @@ clip-path:path("M 0 90 L 0 64 C 0 53 7 47 20 41 C 44 31 60 24 75 10 C 84 3 94 5 
 }
 
 .midfrost-bottom-side{
-width:550px;
+width:500px;
 height:40px;
 flex:0 0 40px;
 display:block;
